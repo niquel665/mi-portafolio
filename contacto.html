@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto</title>
+
+  <!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+  <!-- iconos bonitos -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+  >
+
+  <!-- Fuente poppins para coherencia con cv-->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+  <!-- gradiente bonita al centro -->
+   <style> 
+    body {
+      font-family: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #fff7e6 0, #f8f9fa 45%, #e9ecef 100%);
+    }
+  </style>
+</head>
+<body class="bg-light text-dark">
+
+  <header class="bg-dark text-white py-4 mb-4">
+    <div class="container text-center">
+      <h1 class="h2 mb-2">Contacto</h1>
+      <p class="mb-0 text-white-50">
+        Cuéntame qué necesitas y te responderé a la brevedad 😊
+      </p>
+    </div>
+  </header>
+
+  <main class="container mb-5">
+    <section id="contacto" class="bg-white rounded-4 shadow-lg p-4 p-lg-5 border border-warning-subtle">
+      <div class="row gy-4 align-items-center">
+
+        <!-- Imagen -->
+        <div class="col-12 col-lg-5 text-center">
+          <img
+            src="./assets/img/calculo-remu.webp"
+            alt="Foto cálculo remuneraciones"
+            class="img-fluid rounded-4 shadow-sm"
+          >
+        </div>
+
+        <!-- Formulario -->
+        <div class="col-12 col-lg-7">
+          <h2 class="h4 border-start border-4 border-warning ps-3 mb-3 d-flex align-items-center gap-2">
+            <i class="bi bi-chat-dots-fill text-warning"></i>
+            <span>Contáctame</span>
+          </h2>
+
+          <p class="text-muted small mb-3">
+            Si deseas más información, una propuesta de servicios o tienes una duda puntual,
+            completa el siguiente formulario y coordinamos una reunión.
+          </p>
+
+          <form id="form-contacto" action="#" method="post" class="mt-3">
+
+            <div class="mb-3">
+              <label for="nombre" class="form-label">Nombre completo</label>
+              <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                class="form-control"
+                placeholder="Nombre y apellidos"
+
+              >
+            </div>
+
+            <div class="mb-3">
+              <label for="correo" class="form-label">Correo electrónico</label>
+              <div class="input-group">
+                <span class="input-group-text">
+                  <i class="bi bi-envelope"></i>
+                </span>
+                <input
+                  type="email"
+                  id="correo"
+                  name="correo"
+                  class="form-control"
+                  placeholder="tucorreo@ejemplo.com"
+                  
+                >
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label for="telefono" class="form-label">Teléfono de contacto</label>
+              <div class="input-group">
+                <span class="input-group-text">
+                  <i class="bi bi-telephone"></i>
+                </span>
+                <input
+                  type="tel"
+                  id="telefono"
+                  name="telefono"
+                  class="form-control"
+                  placeholder="+56 9 1234 5678"
+                >
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label for="mensaje" class="form-label">Mensaje</label>
+              <textarea
+                id="mensaje"
+                name="mensaje"
+                rows="4"
+                class="form-control"
+                placeholder="Cuéntame brevemente qué necesitas o qué te gustaría resolver"
+                
+              ></textarea>
+            </div>
+
+            <div class="d-grid d-sm-flex gap-2">
+              <button id="enviar" type="submit" class="btn btn-warning fw-semibold">
+                Enviar
+              </button>
+              <a href="./Mi_curriculum.html" class="btn btn-outline-secondary">
+                ← Volver al CV
+              </a>
+            </div>
+
+            <div id="mensaje-validacion"  class="alert alert-danger mt-3 d-none" role="alert">
+              blablabla
+            </div>
+
+            
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white text-center py-4 mt-4">
+    <p class="mb-1">
+      <i class="bi bi-envelope-at-fill"></i>
+      <a class="link-warning" href="mailto:nicolegarcia665@gmail.com">
+          nicolegarcia665@gmail.com
+      </a>
+    </p>
+    <p class="mb-1">
+      <i class="bi bi-linkedin"></i>
+      <a
+        class="link-warning"
+        href="https://www.linkedin.com/in/nicole-arantxa-urquiza-garcía-b4923372"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        LinkedIn
+      </a>
+    </p>
+    <p class="mb-1"> <i class="bi bi-pin-map-fill"></i>  P. Sherman, calle Wallaby, 42, Sídney</p>
+    <p class="mb-0"><i class="bi bi-telephone-fill"></i>  +56999999999</p>
+  </footer>
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+  ></script>
+  <!-- <script src="./assets/js/script.js"></script> -->
+   <script src="./assets/js/index.js"></script>
+</body>
+</html>

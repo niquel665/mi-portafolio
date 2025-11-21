@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi Curriculum</title>
+
+  <!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+  <!-- iconos bonitos -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+  >
+
+  <!-- Fuente Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+  <!-- Solo para usar Poppins en todo el body -->
+  <style>
+    body {
+      font-family: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #fff7e6 0, #f8f9fa 45%, #e9ecef 100%)
+    }
+  </style>
+</head>
+<body class="bg-light text-dark">
+
+  <!-- HEADER -->
+  <header class="bg-dark text-white text-center py-4">
+    <div class="container">
+      <h1 class="h2 mb-3">Nicole Arantxa Urquiza G.</h1>
+
+      <img
+        src="./assets/img/foto-perfil-nicole.jpeg"
+        alt="Foto de perfil de Nicole Urquiza"
+        class="rounded-circle img-thumbnail mb-3"
+        style="width: 150px; height: 150px; object-fit: cover;"
+      >
+
+      <p class="mb-3 text-start text-sm-center">
+        Analista de Remuneraciones con más de 6 años de experiencia en procesos de nómina, administración
+        de personal, control de asistencia y cumplimiento normativo. Dominio de sistemas ERP como REX+,
+        Payroll ADP y BioSing. Proactiva, con enfoque en la mejora continua y automatización de procesos
+        mediante RPA.
+      </p>
+    </div>
+  </header>
+
+  <!-- saque la navbar del header para hacerla STICKY -->
+  <nav class="navbar navbar-dark navbar-expand-sm bg-dark sticky-top ">
+    <div class="container">
+
+      <!-- Boton hamburguesa -->
+      <button class="navbar-toggler border-warning mx-auto" type="button" data-bs-toggle="collapse" data-bs-target="#menuCV">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- enlaces -->
+      <div class="collapse navbar-collapse justify-content-center text-center" id="menuCV">
+        <ul class="navbar-nav gap-2">
+
+          <li class="nav-item">
+            <a class="nav-link text-warning fw-semibold" href="#experiencia">Experiencia Laboral</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link text-warning fw-semibold" href="#educacion">Educación</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link text-warning fw-semibold" href="#tecnologias">Lista de Tecnologías</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link text-warning fw-semibold" href="#servicios">Servicios</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link text-warning fw-semibold"
+              href="./contacto.html" target="_blank" rel="noopener noreferrer">
+              Contacto
+            </a>
+          </li>
+
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+  <main class="py-4">
+
+    <!-- EXPERIENCIA -->
+    <section id="experiencia" class="container my-3">
+      <div class="bg-white rounded shadow p-4">
+
+        <h2 class="h4 border-start border-4 border-warning ps-3 mb-4">
+          <i class="bi bi-briefcase-fill text-warning"></i> <span>Experiencia Laboral</span>
+        </h2>
+
+         <article class="mb-4">
+          <h3 class="h5 text-secondary">
+            Oct. 2021 - Sep. 2024 EST BAUSIS SPA | Encargada de Remuneraciones
+          </h3>
+          <p class="mb-0 text-justify">
+            Encargada de procesar la nómina de diversos clientes de outsourcing y servicios
+            transitorios. Encargada de la carga y revisión de datos, altas y bajas de
+            trabajadores, confección de contratos, anexos, finiquitos, comprobantes de
+            vacaciones y otras solicitudes. Conciliación bancaria, pago de cotizaciones
+            previsionales, centralización contable, gestión de trabajadores en portal MIDT,
+            tramitación de licencias médicas, regularización de moras presuntas, entre otros.
+            Liderar equipo de remuneraciones según lineamientos de gerencia.
+            Logros: Apoyo en el proceso de toma de decisiones para la digitalización de
+            procesos y encargada de la implementación de la automatización de procesos
+            robóticos (RPA) para el registro masivo en portal MIDT.
+          </p>
+        </article>
+
+        <article class="mb-4">
+          <h3 class="h5 text-secondary">
+            Sep. 2017 - Ene. 2021 BAUSIS CONSULTORES SPA | Asistente de Remuneraciones
+          </h3>
+          <p class="mb-0 text-justify">
+            Encargada de nómina de clientes outsourcing y todo el proceso de vida del
+            trabajador desde la confección del contrato hasta la elaboración del finiquito.
+            Responsable de realizar los cálculos de remuneraciones, cotizaciones, vacaciones,
+            licencias médicas y finiquitos, con sus respectivos controles y reportes.
+            Participación en la implementación de sistemas y mejora de procesos internos del área.
+          </p>
+        </article>
+
+        <article class="mb-0">
+          <h3 class="h5 text-secondary">
+            Nov. 2015 - Ago. 2017 OTEC SGS ACADEMY | Coordinadora de Capacitación
+          </h3>
+          <p class="mb-0 text-justify">
+            Encargada de la coordinación de salas para las distintas capacitaciones,
+            diplomados y eventos de la OTEC. A cargo de gestionar el calendario de cursos y
+            coordinar con los relatores para cada uno. Coordinar coffee break, almuerzos,
+            materiales de estudio y todo lo necesario para la realización de los cursos.
+            También a cargo de coordinar cursos en regiones y en empresas.
+            Encargada del correcto uso del libro de asistencia de SENCE, capacitando a
+            relatores.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- EDUCACIÓN -->
+    <section id="educacion" class="container my-3">
+      <div class="bg-white rounded shadow p-4">
+        <h2 class="h4 border-start border-4 border-warning ps-3 mb-3">
+           <i class="bi bi-mortarboard-fill text-warning"></i>
+         Educación
+        </h2>
+
+        <ul class="bg-light p-3 rounded">
+          <li>2025 - 2026 Bootcamp Fullstack JavaScript | Talento Digital / SENCE</li>
+          <li>2014 - 2017 Tec. Administración de Empresas | CFT Santo Tomás</li>
+          <li>2011 - 2013 Lengua y Literatura Hispánica | Universidad de Chile</li>
+          <li>2009 - 2010 Química | Universidad de Chile</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TECNOLOGÍAS -->
+    <section id="tecnologias" class="container my-3">
+      <div class="bg-white rounded shadow p-4">
+
+        <h2 class="h4 border-start border-4 border-warning ps-3 mb-4">
+          <i class="bi bi-tools text-warning"></i> Tecnologías
+        </h2>
+
+        <div class="row g-4">
+
+          <!-- Manejo actual -->
+          <div class="col-12 col-md-6">
+            <h3 class="h5 text-secondary">Manejo actual</h3>
+            <ol class="bg-light p-3 rounded">
+              <li>Power Bi</li>
+              <li>SQL (consultas)</li>
+              <li>ERP Payroll ADP</li>
+              <li>Excel Avanzado</li>
+              <li>REX+ Remuneraciones</li>
+              <li>ISO 9001:2015</li>
+              <li>NChi 2728:2015</li>
+            </ol>
+          </div>
+
+          <!-- En aprendizaje -->
+          <div class="col-12 col-md-6">
+            <h3 class="h5 text-secondary">En aprendizaje</h3>
+            <ol class="bg-light p-3 rounded">
+              <li>HTML5</li>
+              <li>CSS</li>
+              <li>Git / GitHub</li>
+              <li>JavaScript</li>
+            </ol>
+          </div>
+
+        </div>
+      </div>  
+    </section>
+
+    <!-- Tabla de servicios -->
+    <section id="servicios" class="container my-3">
+      <div class="bg-white rounded shadow p-4">
+        
+        <div class="table-responsive mt-4">
+          <table class="table table-striped table-hover align-middle table-bordered">
+           <h2 class="h4 border-start border-4 border-warning ps-3 mb-4">
+          <i class="bi bi-cup-hot-fill text-warning"></i> Lista de Servicios
+        </h2>
+
+            <thead class="table-dark">
+              <tr>
+                <th scope="col">Servicio</th>
+                <th scope="col">Descripción</th>
+                <th scope="col">Valor referencial</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>Cálculo de remuneraciones</td>
+                <td>Proceso completo de cálculo y emisión de liquidaciones de sueldo.</td>
+                <td>Desde $5.000 por trabajador</td>
+              </tr>
+              <tr>
+                <td>Regularización previsional</td>
+                <td>Revisión, cálculo y regularización de cotizaciones impagas o mal declaradas.</td>
+                <td>Presupuesto según caso</td>
+              </tr>
+              <tr>
+                <td>Implementación de RPA</td>
+                <td>Diseño y acompañamiento en la automatización de procesos de RRHH.</td>
+                <td>Desde $500.000 proyecto</td>
+              </tr>
+              <tr>
+                <td>Asesoría laboral puntual</td>
+                <td>Consultoría por hora en temas laborales y previsionales.</td>
+                <td>$40.000 / hora</td>
+              </tr>
+            </tbody>
+
+            <tfoot>
+              <tr>
+                <td colspan="3">
+                  Valores referenciales, pueden variar según el tamaño y complejidad del cliente.
+                </td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+
+      
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white text-center py-4 mt-4">
+    <p class="mb-1">
+      <i class="bi bi-envelope-at-fill"></i>
+      <a class="link-warning" href="mailto:nicolegarcia665@gmail.com">
+          nicolegarcia665@gmail.com
+      </a>
+    </p>
+    <p class="mb-1">
+      <i class="bi bi-linkedin"></i>
+      <a
+        class="link-warning"
+        href="https://www.linkedin.com/in/nicole-arantxa-urquiza-garcía-b4923372"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        LinkedIn
+      </a>
+    </p>
+    <p class="mb-1"> <i class="bi bi-pin-map-fill"></i>  P. Sherman, calle Wallaby, 42, Sydney </p>
+    <p class="mb-0"><i class="bi bi-telephone-fill"></i>  +56999999999</p>
+  </footer>
+
+  <!-- Bootstrap js -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+  ></script>
+  <script src="./assets/js/index.js"></script>
+</body>
+</html>
